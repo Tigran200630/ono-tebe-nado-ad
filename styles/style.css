@@ -25,6 +25,10 @@
 .header__logo {
   display: block;
   width: 148px;
+  height: 105px;
+}
+.header__logo img {
+  height: 100%;
 }
 .address {
   max-width: 240px;
@@ -69,15 +73,10 @@
 .aligned-text_center {
   margin-top: 20px;
   text-align: center;
-  line-height: 1;
 }
 .aligned-text_right {
   margin-top: 20px;
   text-align: right;
-  line-height: 1;
-}
-.letter-spacing-extended {
-  letter-spacing: 60px;
 }
 .no-letter-spacing {
   letter-spacing: 0;
@@ -86,10 +85,9 @@
   position: relative;
   z-index: 1;
   display: flex;
-  justify-content: flex-end;
+  justify-content: space-between;
   align-items: center;
-  gap: 78px;
-  margin-top: 135px;
+  margin-top: 105px;
 }
 .cover__description-text {
   font-size: 22px;
@@ -122,7 +120,7 @@
 }
 .lots__card-list-item {
   width: 334px;
-  min-height: 563px;
+  min-height: 596px;
   flex-grow: 1;
 }
 .card-link {
@@ -136,7 +134,7 @@
   flex-direction: column;
   justify-content: space-between;
   gap: 30px;
-  min-height: 563px;
+  min-height: 596px;
   height: 100%;
   padding: 51px 40px 48px;
   color: #fff;
